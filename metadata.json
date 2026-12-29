@@ -1,0 +1,6 @@
+{
+  "name": "Sri Raghavendra Service — Commercial & Industrial Cleaning Machinery",
+  "description": "Sri Raghavendra Service (Poonamallee, Chennai): Manual walk-behind scrubbers, industrial ride-on sweepers, road sweeping machines, single disc polishers, equipment sales, rentals, and AMC service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

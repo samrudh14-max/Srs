@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #140305;
+    color: #fef3c7;
+    color-scheme: dark;
+  }
+
+  ::selection {
+    background-color: #dc2626;
+    color: #fef08a;
+  }
+}
+
+/* Custom scrollbar in red and yellow theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #140305;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #7f1d1d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b45309;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
